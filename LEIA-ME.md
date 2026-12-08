@@ -7,3 +7,7 @@ Imagens que as TV Box mostram depois de ligar (tela 3). Elas revezam: uma por ve
 - `fixa/`: cópia da tela 2 (a fixa, que vai gravada no cartão). Só para registro; mudar aqui não muda as caixas.
 
 As caixas conferem esta lista quando conectam na internet e passam a usar a nova a partir da próxima vez que ligar.
+
+## Atualização dos aplicativos
+
+- `apps.json` e pasta `apps/`: APKs que as caixas baixam e instalam sozinhas quando conectam (só se a versão for maior que a instalada). Instruções em `apps/LEIA-ME.md`.
