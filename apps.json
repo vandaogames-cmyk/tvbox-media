@@ -1,4 +1,6 @@
 {
-  "versao": 1,
-  "apps": []
+  "versao": 2,
+  "apps": [
+    { "pacote": "br.com.vandaogames.midia", "versao": 2, "arquivo": "apps/midia-tvbox-2.apk" }
+  ]
 }
