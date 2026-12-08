@@ -1,8 +1,10 @@
 {
-  "versao": 1,
+  "versao": 2,
   "segundos": 7,
   "telas": [
     "telas/01-vandao-games.png",
-    "telas/02-tvbox-1-mes-gratis.png"
+    "telas/03-vandao-e-tvbox.png",
+    "telas/02-tvbox-1-mes-gratis.png",
+    "telas/03-vandao-e-tvbox.png"
   ]
 }
