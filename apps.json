@@ -1,6 +1,6 @@
 {
-  "versao": 4,
+  "versao": 5,
   "apps": [
-    { "pacote": "br.com.vandaogames.midia", "versao": 4, "arquivo": "apps/midia-tvbox-4.apk" }
+    { "pacote": "br.com.vandaogames.midia", "versao": 5, "arquivo": "apps/midia-tvbox-5.apk" }
   ]
 }

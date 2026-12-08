@@ -1,6 +1,6 @@
 {
-  "versao": 4,
-  "segundos": 30,
+  "versao": 5,
+  "segundos": 60,
   "telas": [
     "telas/01-vandao-games.png",
     "telas/03-vandao-e-tvbox.png",
